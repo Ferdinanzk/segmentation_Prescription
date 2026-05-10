@@ -1,0 +1,22 @@
+# Large training data archive (>100 MB — exceeds GitHub limit)
+custom_data.zip
+
+# Base YOLO model (download separately from ultralytics)
+yolo11m-seg.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+captured_documents/

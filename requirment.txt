@@ -1,0 +1,8 @@
+accelerate
+ultralytics
+opencv-python
+pillow
+numpy
+matplotlib
+timm
+einops

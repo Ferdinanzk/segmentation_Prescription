@@ -1,0 +1,6 @@
+train: C:/Users/ferdinan/Downloads/專題_AI_/segmentation/train
+val: C:/Users/ferdinan/Downloads/專題_AI_/segmentation/val
+
+nc: 1
+
+names: ['prescription']
